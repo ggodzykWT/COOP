@@ -65,19 +65,36 @@ def fetch_csv(url):
         return resp.read().decode("utf-8-sig")
 
 
+def _get_ci(row, key):
+    # Case-insensitive lookup, tolerant of header casing drift in the Sheet
+    # (e.g. a coordinator typing "Category" where the code expects "category").
+    if key in row:
+        return row[key]
+    key_lower = key.lower()
+    for k, v in row.items():
+        if k and k.lower() == key_lower:
+            return v
+    return None
+
+
 def parse_records(csv_text):
     reader = csv.DictReader(io.StringIO(csv_text))
     records = []
     for row in reader:
-        name = (row.get("Partner(s)") or "").strip()
+        name = (_get_ci(row, "Partner(s)") or "").strip()
         if not name:
             continue  # blank/placeholder row
-        street = (row.get("Street") or "").strip()
-        city = (row.get("City") or "").strip()
-        state = (row.get("State") or "").strip()
-        zip_ = (row.get("ZIP") or "").strip()
-        entries_raw = (row.get("Student Count") or "").strip()
-        category = (row.get("category") or "").strip()
+        street = (_get_ci(row, "Street") or "").strip()
+        city = (_get_ci(row, "City") or "").strip()
+        state = (_get_ci(row, "State") or "").strip()
+        zip_raw = (_get_ci(row, "ZIP") or "").strip()
+        # Google Sheets auto-detects ZIP as a number and drops the leading
+        # zero (e.g. "01830" -> "1830"). Re-pad to 5 digits regardless of
+        # what the Sheet exported, so this can't silently recur.
+        zip_digits = re.sub(r"\D", "", zip_raw)
+        zip_ = zip_digits.zfill(5) if zip_digits else ""
+        entries_raw = (_get_ci(row, "Student Count") or "").strip()
+        category = (_get_ci(row, "category") or "").strip()
 
         if not category:
             print(f"  WARNING: {name!r} has no category set", file=sys.stderr)

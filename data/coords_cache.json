@@ -37,6 +37,10 @@
 -71.089221
 ],
 "100 Hall Street, Haverhill, MA 000-000-1830": null,
+"100 Hall Street, Haverhill, MA 01830": [
+42.784008,
+-71.089221
+],
 "100 West Main Street, Georgetown, MA 01833": [
 42.728441,
 -70.995768
@@ -50,6 +54,10 @@
 -70.884927
 ],
 "104 Pleasant Valley st, Methuen, MA": [
+42.743329,
+-71.152379
+],
+"104 Pleasent Vally st, Methuen, MA 01844": [
 42.743329,
 -71.152379
 ],
@@ -106,6 +114,10 @@
 -71.018585
 ],
 "115 Amesbury Line Road, Haverhill, MA 01830": [
+42.814216,
+-71.018585
+],
+"115 Amesbury line RD, Haverhil, MA 01830": [
 42.814216,
 -71.018585
 ],
@@ -246,6 +258,14 @@
 -71.080398
 ],
 "19 Jewell St., S. Hampton, NH 000-000-3827": [
+42.878474,
+-70.961489
+],
+"19 Jewell St., S. Hampton, NH 0000003827": [
+42.878474,
+-70.961489
+],
+"19 Jewell St., S. Hampton, NH 03827": [
 42.878474,
 -70.961489
 ],
