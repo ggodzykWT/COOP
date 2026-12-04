@@ -86,7 +86,9 @@ def parse_records(csv_text):
             continue  # blank/placeholder row
         street = (_get_ci(row, "Street") or "").strip()
         city = (_get_ci(row, "City") or "").strip()
-        state = (_get_ci(row, "State") or "").strip()
+        # Normalize case ("Ma" -> "MA") so the same state isn't counted twice
+        # and towns don't get split into duplicate groups by casing.
+        state = (_get_ci(row, "State") or "").strip().upper()
         zip_raw = (_get_ci(row, "ZIP") or "").strip()
         # Google Sheets auto-detects ZIP as a number and drops the leading
         # zero (e.g. "01830" -> "1830"). Re-pad to 5 digits regardless of
