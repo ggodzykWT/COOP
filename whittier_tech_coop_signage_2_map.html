@@ -94,7 +94,7 @@ try{
   const map=L.map('map',{zoomControl:false,attributionControl:false,dragging:false,scrollWheelZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,touchZoom:false}).setView([42.76,-71.02],9);
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19}).addTo(map);
   const layer=L.layerGroup().addTo(map);
-  records.forEach(r=>{
+  records.filter(r=>r.students>0).forEach(r=>{
     const c=COORDS[r.address];
     if(!c)return;
     const m=L.marker(c,{icon:L.divIcon({className:'',html:'<div class="dot"></div>',iconSize:[15,15],iconAnchor:[7,7]})});
