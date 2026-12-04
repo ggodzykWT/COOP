@@ -6,7 +6,7 @@ Dr Frank Chow DDS,89 W main St ,Merrimac,MA,01860,1,Dental
 Merrimac Valley Medical Associates,421 Merrimack St Suite 201,Methuen,MA,01844,1,Medical Assist.
 Sarah's Place ,180 Water St,Haverhill,MA,01830,1,Health Assist.
 Baker Katz,94 Boardman St,Haverhill ,MA,01830,1,Health Assist.
-Newburyport Dental Associates ,"37 ½ Forrester St,","Newburyport,",MA,01950,1,Dental
+Newburyport Dental Associates ,"37 ½ Forrester St,",Newburyport,MA,01950,1,Dental
 Riverside Pediatric Dentistry,194r Main st ,Amesbury,MA,01913,1,Dental
 ALEPMED- Dental,152 Pleasant St, North Adnover,MA,01845,1,Dental
 Deveau Electrical,22 Whitehall Rd,Amesbury,MA,01918,1,Electrical
@@ -82,11 +82,11 @@ Collier Masonry,538 Forest Street,Methuen,MA,01844,1,Masonry
 Corso Plumbing,100 Hall Street ,Haverhill,MA,01830,0,
 East coast welding ,104 Parker st,Newburyport ,MA,01950,1,Metal Fab
 IDB Electrical Service,14 Hilldale Ave,Middleton,MA,01949,1,Electrical
-Labonte Electric,1078 Broadway,Haverhill,Ma,01832,1,Electrical
+Labonte Electric,1078 Broadway,Haverhill,MA,01832,1,Electrical
 Ambrose Home Improvement,710 Bay Rd,S. Hamilton,MA,01982,1,Carpentry
 East coast welding ,104 Parker st,Newburyport ,MA,01950,1,Metal Fab
-Product resources ,4 Mulliken way,Newburyport,Ma,01950,1,Electron./Rob.
-Product resources ,4 Mulliken way,Newburyport,Ma,01950,1,Electron./Rob.
+Product resources ,4 Mulliken way,Newburyport,MA,01950,1,Electron./Rob.
+Product resources ,4 Mulliken way,Newburyport,MA,01950,1,Electron./Rob.
 East coast welding ,104 Parker st,Newburyport ,MA,01950,1,Metal Fab
 Cals Stone Pipe Septic,100 West Main Street,Georgetown,MA,01833,1,HVAC
 North Shore Mechanical Contractors LLC,72 Jonspin Rd.,Wilmington ,MA,01887,1,Plumbing
@@ -101,9 +101,9 @@ CVS,2 Macy St,Amesbury,MA,01913,1,Medical Assist.
 CVS,13 1/2 Pond St,Newburyport,MA,01950,1,Medical Assist.
 Belko Landscaping,233 Lawrence Rd,Salem,MA,03079,1,Masonry
 Belko Landscaping,233 Lawrence Rd,Salem,NH,03079,1,Masonry
-Earl G. Morrill Electric Contr. Inc,142 Haverhill Rd,Amesbury,Ma,01913,1,Electrical
+Earl G. Morrill Electric Contr. Inc,142 Haverhill Rd,Amesbury,MA,01913,1,Electrical
 DEI Systems,24 Sunnyslope Ave.,Tewksbury,MA,01876,1,Electrical
-DMI ,70 Tenney Street,Georgetwon,MA,01833,0,
+DMI ,70 Tenney Street,Georgetown,MA,01833,0,
 Flynn Fence,193 S Elm St,Haverhill,MA,01835,1,Masonry
 Charlotte Mechanical,16 Sheridan St,Haverhill,MA,01830,0,
 American Sheetmetal,4 Fanaras Drive,Salisbury,MA,01952,0,
@@ -156,7 +156,7 @@ Print Pro ,233 Neck Rd,Haverhill ,MA,01835,1,DVC
 Smith Electrical,19 Jewell St. ,S. Hampton,NH,03827,1,Electrical
 Maffei Sudden Services,383 Main St,Rowley,MA,01969,1,Plumbing
 Design Mechanical,70 Tenney Street,Georgetwon,MA,01833,1,Plumbing
-Boston centerless,11 Presidential Way,Wouburn ,MA,01801,1,Adv. Mfg.
+Boston centerless,11 Presidential Way,Woburn,MA,01801,1,Adv. Mfg.
 East coast welding ,104 Parker st,Newburyport ,MA,01950,1,Metal Fab
 Angry Donut ,42 Inn St ,Newburyport ,MA,01950,1,Culinary
 Chococoa Baking Co,50 Water St,Newburyport,MA,01950,1,Culinary
@@ -176,24 +176,24 @@ Bayberry and Co.,40 Timber Swamp Road,Hampton,NH,02482,1,Masonry
 American Sheetmetal,4 Fanaras Drive,Salisbury,MA,01952,1,HVAC
 Dr. Quinn Pediatrics ,253 Low St ,Newburyport,MA,01950,1,Dental
 Fairview Machine,427 Boston st. ,Topsfield,MA,01983,1,Adv. Mfg.
-Angie's Service,,,,,1,Auto Tech
+Angie's Service,,,MA,,1,Auto Tech
 East coast welding ,104 Parker st,Newburyport ,MA,01950,1,Metal Fab
-Design Mechanical,70 Tenney Street,Georgetwon,MA,01833,1,Plumbing
+Design Mechanical,70 Tenney Street,Georgetown ,MA,01833,1,Plumbing
 Smith Electrical,19 Jewell St. ,S. Hampton,NH,03827,1,Electrical
 Adom engineering,131 Avco Rd,Haverhill,MA,01835,1,Adv. Mfg.
 O'Rielly's Auto Parts,13 Plaistow Rd,Plaistow,NH,03865,1,Auto Tech
 Haverhill Bank,163 s Main St ,Haverhill ,MA,01830,1,Bus/Mkt.
-Haverhill Bank,180 merrimac st ,haverhill,MA,01830,1,Bus/Mkt.
-Salem Brake & Clutch,63 Bridge Street,Beverly,Ma,01970,1,Metal Fab
+Haverhill Bank,180 merrimac st ,Haverhill,MA,01830,1,Bus/Mkt.
+Salem Brake & Clutch,63 Bridge Street,Beverly,MA,01970,1,Metal Fab
 American Sheetmetal,4 Fanaras Drive,Salisbury,MA,01952,1,HVAC
 New Meadow Motor,3 Topsfield Rd,Ipswich,MA,01938,1,Auto Tech
 Applied Graphics ,61 S Hunt Rd,Amesbury ,MA,01913,1,DVC
 Caffe Nero,99 Rockingham park BVD,Salem,NH,03079,1,Culinary
-Georgetown Dental Partners,25 East Main St,Georggetown,MA,01833,1,Dental
+Georgetown Dental Partners,25 East Main St,Georgetown ,MA,01833,1,Dental
 Anchor Stone Fabrication,24 Blanchard Rd ,Burlington ,MA,01803,1,Metal Fab
-Product resources ,4 Mulliken way,Newburyport,Ma,01950,1,Electron./Rob.
+Product resources ,4 Mulliken way,Newburyport,MA,01950,1,Electron./Rob.
 Kershaw Home Services,53 Washington St,Rochester,NH,03867,1,Electrical
-Crystal Engineering,2 Stanley Tucker Dr,Newburyport,Ma,01950,1,Engineering
+Crystal Engineering,2 Stanley Tucker Dr,Newburyport,MA,01950,1,Engineering
 Rochester Electronics,16 Malcom Hoyt Dr.,Newburyport,MA,01950,1,CAD/Draft.
 Pentucket Bank ,395 Lowell Ave ,Haverhill ,MA,01830,1,Bus/Mkt.
 Pentucket Bank ,395 Lowell Ave ,Haverhill ,MA,01830,1,Bus/Mkt.
@@ -204,14 +204,14 @@ Rochester Electronics,16 Malcom Hoyt Dr.,Newburyport,MA,01950,1,CAD/Draft.
 Applied Graphics ,61 S. Hunt Rd,Amesbury ,MA,01913,1,DVC
 Councilman Electric,90 Main st.,Atkinson,NH,03811,1,Electrical
 3 Sweet Peas Bakery ,164 Main St ,Rowley,MA,01969,1,Hospitality
-Design Mechanical,70 Tenney Street,Georgetwon,MA,01833,1,Plumbing
+Design Mechanical,70 Tenney Street,Georgetown ,MA,01833,1,Plumbing
 Maffei Sudden Services,383 Main St,Rowley,MA,01969,1,Plumbing
 Rochester Electronics,16 Malcom Hoyt Dr.,Newburyport,MA,01950,1,Electron./Rob.
 Little Footprints,800 Broadway,Haverhill,MA,01832,1,Medical Assist.
 Palmer Gas and Oil,13 Hall Farm Road,Atkinson,NH,03811,1,HVAC
 Nardonne Electrical Corporation,160 Olympia Ave.,Woburn,MA,01801,1,Electrical
 MacDiarmid Machine ,5 Perry Way,Newburyport,MA,01950,1,Adv. Mfg.
-Olympic Engineering Services Inc ,65 Avco rd unit C,Haverhill,Ma,01835,1,Adv. Mfg.
+Olympic Engineering Services Inc ,65 Avco rd unit C,Haverhill,MA,01835,1,Adv. Mfg.
 The Window Source,99 Ledge Road Suite 7,Seabrook,NH,,1,Carpentry
 Joe's Electrical Corp,34 North St,Methuen,MA,01844,1,Electrical
 East coast welding ,104 Parker st,Newburyport ,MA,01950,1,Metal Fab
